@@ -616,6 +616,11 @@ figcaption {
 
 /* Contact */
 
+.contact-page .eyebrow,
+.contact-page .motion-toggle {
+  text-transform: lowercase;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
