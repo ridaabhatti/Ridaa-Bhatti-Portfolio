@@ -643,6 +643,33 @@ figcaption {
   font-size: 14px;
 }
 
+.contact-links {
+  display: grid;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-links a {
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 44px;
+}
+
+.contact-links a span {
+  color: var(--gold);
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  color: var(--gold);
+  text-shadow: 0 0 8px var(--gold), 0 0 18px var(--gold);
+}
+
 .contact-form {
   display: flex;
   flex-direction: column;
