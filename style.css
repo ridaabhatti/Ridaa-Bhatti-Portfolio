@@ -653,7 +653,7 @@ figcaption {
 
 .contact-links a {
   display: inline-grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
   gap: 8px;
   max-width: 100%;
