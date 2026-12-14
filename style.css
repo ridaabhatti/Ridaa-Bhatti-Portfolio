@@ -616,6 +616,11 @@ figcaption {
 
 /* Contact */
 
+.contact-page .eyebrow,
+.contact-page .motion-toggle {
+  text-transform: lowercase;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
@@ -636,6 +641,33 @@ figcaption {
   gap: 24px;
   margin-top: 24px;
   font-size: 14px;
+}
+
+.contact-links {
+  display: grid;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-links a {
+  display: inline-grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 44px;
+}
+
+.contact-links a span {
+  color: var(--gold);
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  color: var(--gold);
+  text-shadow: 0 0 8px var(--gold), 0 0 18px var(--gold);
 }
 
 .contact-form {
